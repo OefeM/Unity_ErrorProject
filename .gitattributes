@@ -1,0 +1,13 @@
+# Unity fájlok kizárása a nyelvstatisztikából
+*.mat linguist-language=ignore
+*.meta linguist-language=ignore
+*.asset linguist-language=ignore
+*.shader linguist-language=ignore
+*.prefab linguist-language=ignore
+*.unity linguist-language=ignore
+*.anim linguist-language=ignore
+*.controller linguist-language=ignore
+*.wlt linguist-language=ignore
+
+# C# fájlok kiemelése
+*.cs linguist-language=C#
